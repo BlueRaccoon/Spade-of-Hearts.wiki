@@ -56,21 +56,17 @@ Leaves behind Fires; Ignites on 3+ damage.
 - **[+3]** Athletic ; 💪Channel ; Endure
 - **[+2]** Traversal ; 🧿Scry ; ????
 
-### Gear / Attacks
+## Gear / Attacks
 - **Knight Sword** — [🗡️Melee ] [ 4(3) ] [  ]  
 - **Shield Slam** — [ 🗡️Close ] [ 2(3) ] [ Bash ]  
 - **Knight Shield** — [ 🔄 Block 4 Damage ]
 
 ## Special Features
 
-
-> 
-
 > 👃 **Nauseating** — Horrible to behold, and eminates a terrible stench. Anything that can smell is alerted to its presence (though not of its location). Animates are exempt.
 > - ***Nearby*** creatures at start of their turns must make `[♥Endure/Will]`, or they can't bear to stay. If they don't immediately leave, become *Nauseated*
 > - At 2⭐, target acclimates & no longer needs to make the check.
 > - **[Nauseated]** -1 Penalty to everything; can't recover Health. **Recover** to re-attempt check.
-
 
 ## Techniques
 
@@ -86,7 +82,7 @@ Leaves behind Fires; Ignites on 3+ damage.
 
 🔷 **Dramatic Leap** — Attack a target in an adjacent area; leaves you **💔Exposed** before & after. Bonus Crit on hit. If attacking from above, split any Fall/Collision damage with target on hit.
 
-### Magic
+## Magic
 💪 **Endeavor** —  
 **[✨X|🔷Act|💔Exposed]** Perform a physical Action, succeed with ⭐X.  
 **[ Enh+1 ]** +2(2) Damage +Siege; normal weapons may be Damaged/Broken
